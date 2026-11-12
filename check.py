@@ -1,6 +1,12 @@
-# Checksum helper required by the submission instructions.
-# pip install checksumdir setuptools   then:  python check.py
-import checksumdir
+import os
+import sys
 
-hash = checksumdir.dirhash("emp_2XfXXXXXXX")  # replace with your root folder name
+try:
+    import checksumdir
+except ModuleNotFoundError:
+    print("Missing dependency: install it with 'pip install checksumdir setuptools' and rerun this script.")
+    sys.exit(1)
+
+root = os.path.abspath(os.path.dirname(__file__))
+hash = checksumdir.dirhash(root)
 print("Directory Checksum:", hash)
