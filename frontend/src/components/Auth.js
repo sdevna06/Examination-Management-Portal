@@ -26,7 +26,6 @@ export default {
     <section class="auth-hero">
       <h1>Book your viva. Get graded fairly.</h1>
       <p>One place for examination slots, rubric-based marking and published results.</p>
-      <div class="sheet">Viva · Practical · Project demo<br>Rubric score: <b>17</b> / 20</div>
       <p v-if="landing && landing.open_count" class="mt-4 mb-0">{{ landing.open_count }} examination(s) open for booking: {{ landing.open_exams.map(e => e.name).join(', ') }}</p>
     </section>
     <section class="auth-form"><div class="box">
