@@ -66,4 +66,3 @@ backend/    Flask API, database, Celery jobs, Redis cache
 frontend/   Vue pages (index.html and src/)
 api.yaml    API definition
 ```
->>>>>>> 13610e9f135b5f1cb8cbd1a21a530b33b09840a0
